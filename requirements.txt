@@ -1,0 +1,39 @@
+# ── Core ML ──────────────────────────────────────────────────────────────────
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.37.0
+diffusers>=0.26.0
+accelerate>=0.26.0
+
+# ── CLIP RAG ─────────────────────────────────────────────────────────────────
+open-clip-torch>=2.24.0        # OpenCLIP: ViT-L/14, ViT-H/14 variants
+chromadb>=0.4.22               # vector store with persistent on-disk index
+Pillow>=10.2.0
+numpy>=1.26.0
+scipy>=1.12.0
+
+# ── Dataset utilities ─────────────────────────────────────────────────────────
+pycocotools>=2.0.7             # MS-COCO annotation parsing
+datasets>=2.17.0               # HuggingFace datasets (LAION subset streaming)
+ftfy>=6.1.3                    # text cleaning (used inside CLIP tokenizer)
+
+# ── Agents ───────────────────────────────────────────────────────────────────
+langgraph>=0.1.0
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-openai>=0.0.5        # swap for anthropic if preferred
+
+# ── GAN / training ───────────────────────────────────────────────────────────
+lpips>=0.1.4                   # perceptual loss for CycleGAN
+kornia>=0.7.1                  # differentiable image augmentation
+
+# ── UI ───────────────────────────────────────────────────────────────────────
+gradio>=4.19.0
+
+# ── Utils ────────────────────────────────────────────────────────────────────
+tqdm>=4.66.0
+pydantic>=2.6.0
+python-dotenv>=1.0.0
+loguru>=0.7.2
+rich>=13.7.0                   # pretty console output
+pytest>=8.0.0

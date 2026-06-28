@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+*.egg-info/
+
+# Data — too large for GitHub
+data/raw/
+data/index/
+data/processed/
+
+# Model weights
+data/lora/
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.pth
+
+# Generated outputs (keep structure, not images)
+data/outputs/*/
+!data/outputs/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+*.env
+
+# ChromaDB
+*.sqlite3
+chroma/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
