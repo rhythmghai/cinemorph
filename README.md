@@ -14,7 +14,7 @@ CineMorph is an end-to-end AI pipeline that combines **CLIP-based RAG retrieval*
 |---|---|
 | *"The last starship drops out of warp above a dying planet. Captain Reyes stares at the burning surface. Her crew looks to her — ten thousand people still on the ground. She gives the order to descend."* | 4-panel storyboard: AERIAL → CLOSE_UP → MEDIUM → CLOSE_UP, avg continuity 0.705 ✅ |
 
-![CineMorph UI](data/outputs/noir_test/storyboard_grid.png)
+![CineMorph UI](assets/noir_storyboard.png)
 
 ---
 
